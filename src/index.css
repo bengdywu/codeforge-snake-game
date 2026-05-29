@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tailwind 的 preflight 已关闭，使用 MUI 的 CssBaseline */
+/* 这里放置全局自定义样式 */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0f0f1a;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* MUI dark mode 背景色覆盖，确保与 Tailwind 一致 */
+body {
+  background-color: #0f0f1a !important;
+}

@@ -1,0 +1,31 @@
+/* 全局 App 级样式 */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #0f0f1a;
+}
+
+/* 自定义滚动条 */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0f0f1a;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 3px;
+}
+
+/* 禁止移动端长按选择 */
+* {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* 允许输入框选择 */
+input,
+textarea {
+  -webkit-user-select: text;
+  user-select: text;
+}
